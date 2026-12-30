@@ -176,3 +176,27 @@ h1{font-size:clamp(42px,6vw,82px);line-height:1.02;letter-spacing:-.025em}
 }
 @media(min-width:851px) and (max-width:1240px){.path-in{text-align:center}}
 .qz{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.qz-n{font-size:13px;color:var(--muted);line-height:1.3}
+/* Bloc « 6 mois d’accompagnement » */
+.suivi{margin:44px 0 0}
+.suivi-n{margin-top:10px;font-family:var(--serif);font-size:clamp(72px,9vw,124px);line-height:1;letter-spacing:-.03em;color:var(--gold);white-space:nowrap}
+/* Ligne de séparation entre les grandes parties */
+main>.section,main>.final{position:relative}
+main>.section:before,main>.final:before{content:"";position:absolute;top:0;left:50%;width:min(1180px,calc(100% - 32px));height:1px;transform:translateX(-50%);background:rgba(236,208,145,.38)}
+/* Bloc Analytics Pro */
+#analytics .visual{height:auto}#analytics .copy p strong{display:block}
+.ana-titre{margin-bottom:36px;text-align:center}
+#analytics .ana-titre h2{max-width:none;margin:14px 0 0;font-size:clamp(46px,9vw,124px);line-height:1;letter-spacing:-.03em}
+.ana-titre p{max-width:1000px;margin:22px auto 0;color:#c9d1e4;font-size:clamp(18px,1.9vw,23px);line-height:1.45}
+.ana-titre .kicker{font-size:clamp(13px,1.3vw,17px)}
+.ana-q{display:block;margin-top:6px;color:var(--gold);font-family:var(--serif);font-size:clamp(27px,3.4vw,44px);line-height:1.15}
+.ana-r{width:fit-content;max-width:100%;margin:24px auto 0;padding:14px 32px;border:1.5px solid var(--gold);border-radius:16px;background:var(--face);color:#fff;font-size:clamp(18px,2vw,26px);font-weight:600;line-height:1.3;text-align:center}.ana-r small{display:block;margin-top:4px;color:var(--gold);font-size:15px;font-weight:500}
+@media(max-width:600px){.ana-r{padding:13px 18px}}
+.ana{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.ana li{padding-top:18px;border-top:1px solid var(--edge)}
+.ana h3{margin:0 0 8px;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;color:var(--gold)}
+.ana p{margin:0;color:#c9d1e4;font-size:16px;line-height:1.5}
+.ana-offre{margin-top:40px;padding:24px 30px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;border:1px solid var(--edge);border-radius:16px;background:var(--face)}
+.ana-offre strong{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.15;color:var(--gold)}
+.ana-offre span{color:#f7f9ff;font-size:17px}
+@media(max-width:1000px){.ana{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ana{grid-template-columns:minmax(0,1fr);gap:22px}.ana-offre{padding:20px 22px}}
